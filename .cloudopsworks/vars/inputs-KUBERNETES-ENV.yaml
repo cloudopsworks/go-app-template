@@ -13,6 +13,7 @@ namespace: NAMESPACE
 secret_files:
   enabled: false
   #files_path: values/secrets
+  #expand_secrets: false  # AWS with aws.external_secrets.enabled only: true renders secret files with pulled Secrets Manager values (stored in Terraform state); false copies them as-is. Default: false.
   mount_point: /app/secrets
 config_map:
   enabled:  false
